@@ -1,0 +1,18 @@
+# SunoDoc — requirements.txt
+# Install via setup.bat (handles llama-cpp-python GPU variant separately)
+
+gradio==4.44.0
+huggingface_hub>=0.23.0
+Pillow>=10.0.0
+psutil>=5.9.0
+
+# TTS — Coqui offline Hindi TTS (Mozilla Public License)
+TTS>=0.22.0
+
+# STT — Local Whisper (MIT)
+pywhispercpp>=1.0.0
+
+# llama-cpp-python installed separately by setup.bat
+# CPU:        pip install llama-cpp-python
+# CUDA 12.1:  pip install llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cu121
+# CUDA 12.4:  pip install llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cu124
