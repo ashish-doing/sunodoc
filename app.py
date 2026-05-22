@@ -658,6 +658,7 @@ with gr.Blocks(css=CSS, title="SunoDoc — सुनो, समझो") as demo:
                 ask_btn = gr.Button(
                     "🗣️  Ask Follow-up in Hindi",
                     variant="primary",
+                    size="sm",
                 )
             with gr.Column(scale=1):
                 transcribed    = gr.Textbox(label="आपका प्रश्न / Your question", interactive=False, lines=2)
